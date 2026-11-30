@@ -1,0 +1,64 @@
+# JoyTeam
+
+A meeting room where you talk to a team of AI specialists. One HTML file, no server.
+
+**Open it:** https://joy0ne.github.io/joyteam/
+
+Version 6.3.0 · build `6.3.0+385ae204d8` · standalone page · a personal tool by joyLab
+
+## What it does
+
+- 147 specialties in 12 teams, from business and IBM Z to sciences, engineering, languages and sport. Each specialty has two chairs that work from different lenses.
+- Talk or type. Start a message with a name to call that teammate, or let the room choose who answers.
+- Every teammate has a signature look and a synthetic voice. No face is the likeness of a person.
+- Upgrades in a meeting: ask for a new specialist, a new team, another look or a note. You read the draft and apply it; the page restarts by itself and brings you back to the meeting. An upgrade is data that you approved, never code.
+
+## What you need
+
+Your own API key. The page asks for it before you join.
+
+- Claude API (`api.anthropic.com`), under your Anthropic key and Anthropic's terms.
+- Gemini API (`generativelanguage.googleapis.com`), under your Google key and Google's terms.
+
+What you say goes from your browser straight to the provider you chose. Usage runs on your key, at that provider's prices. This page cannot use a Claude subscription.
+
+## Your data
+
+- Meetings, settings, upgrades and, if you choose, the keys are saved only in your browser.
+- No analytics, no advertising, no cookies, no fonts or scripts from other sites, and no server of ours.
+- Dictation and device voices come from your browser or operating system, which may process audio on their own servers.
+- In the app, "About, privacy and terms" has the full text, a download of everything saved and a delete of everything.
+
+## Security
+
+- The page carries its own Content-Security-Policy: scripts are locked to the hash of the page's one script and the network to the two APIs above, with no outside frames, no workers and no form posts.
+- It will not use an API key when it is embedded inside another site.
+- It asks search engines not to index it (`noindex,nofollow`). Anyone with the link can still open it.
+- **Shared storage.** Every project page under `joy0ne.github.io` shares one browser storage area. A key kept "On this device" can be read by anyone using that browser profile and by other pages served from the same address. Keep it "Until I close this tab" (the default) or "Only until I reload this page", create a key just for this page and set a monthly spend limit in the provider's console.
+- `index.html` is a build output. Do not edit it by hand: the browser runs the script only while it matches the hash in the policy, so a changed script leaves a page that does nothing.
+- To check that the page is the audited build: `sha256(index.html)` is `77de8febce632815c2a8b4a4d1bd16035b31127b8f66cab1280e6037882c1a96`.
+
+## Limits
+
+- The teammates are not people. Their faces are illustrations, their voices are synthetic and their words are written by AI models, which can be wrong. Check anything that matters.
+- Medical, legal, financial, career, engineering, training and nutrition answers are analysis and education, not advice from a licensed professional.
+- "Elon" is a fictional archetype of first-principles engineering. It is not Elon Musk, does not speak for him and is not endorsed by him.
+- The line "In the tradition of" names people of the past whose work a field builds on; the teammates are not those people and do not speak for them.
+- A specialist added by an upgrade was written by an AI during a meeting and has not been audited like the built-in ones.
+- A tool for adults at work and study. It is not directed to children.
+
+## Checks
+
+On 2026-11-30 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 14.9 million fuzz checks and 22,995 deterministic checks, with 18 performance runs inside their budgets, in headless Chromium with a smaller pass on WebKit. In those tests the provider APIs are simulated; no test spends a real key.
+
+## Not in this repository
+
+The source, the tests, the Claude Code agent pack and the chat skill.
+
+## Names and marks
+
+Independent project, not affiliated with, sponsored or endorsed by Anthropic, Google or IBM. Claude is a trademark of Anthropic. Gemini is a trademark of Google LLC. IBM, IBM Z, z/OS, Db2, CICS, IMS and Redbooks are trademarks of IBM. Other names belong to their owners. The Cortex Ville roles work from that company's public pages and profiles and from what you tell them; they are not a product or a statement of Cortex Ville.
+
+Questions or removal requests: open an issue in this repository.
+
+© 2026 joyLab. No license has been chosen yet.
