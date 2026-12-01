@@ -4,12 +4,16 @@ A meeting room where you talk to a team of AI specialists. One HTML file, no ser
 
 **Open it:** https://joy0ne.github.io/joyteam/
 
-Version 6.3.0 · build `6.3.0+385ae204d8` · standalone page · a personal tool by joyLab
+Version 6.4.0 · build `6.4.0+2f564d9b8c` · standalone page · a personal tool by joyLab
 
 ## What it does
 
 - 147 specialties in 12 teams, from business and IBM Z to sciences, engineering, languages and sport. Each specialty has two chairs that work from different lenses.
-- Talk or type. Start a message with a name to call that teammate, or let the room choose who answers.
+- Talk or type. Start a message with a name to call that teammate, or let the room choose who answers. Someone who is not on the call joins when you call them by name ("Jurist: ...", "bring in the Jurist") or from the Team tab.
+- Ask who is on the team ("quem está no time?", "list the team") and the page itself shows everyone, by team, without a call to the AI.
+- **Pause AI** stops the reply, the voice, dictation and any work in progress at once. What you write meanwhile waits on screen and is answered when you resume.
+- The top bar always shows which AI is answering, its model and its state: answering, switched, busy, at a limit or paused.
+- With a key for each AI, a call that one of them cannot take because it reached a limit goes to the other one at once. Settings turns this off.
 - Every teammate has a signature look and a synthetic voice. No face is the likeness of a person.
 - Upgrades in a meeting: ask for a new specialist, a new team, another look or a note. You read the draft and apply it; the page restarts by itself and brings you back to the meeting. An upgrade is data that you approved, never code.
 
@@ -25,6 +29,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 ## Your data
 
 - Meetings, settings, upgrades and, if you choose, the keys are saved only in your browser.
+- A meeting goes to the second provider only if you saved a key for it and the automatic switch is on; the conversation says so the first time it happens, with the company whose terms then apply.
 - No analytics, no advertising, no cookies, no fonts or scripts from other sites, and no server of ours.
 - Dictation and device voices come from your browser or operating system, which may process audio on their own servers.
 - In the app, "About, privacy and terms" has the full text, a download of everything saved and a delete of everything.
@@ -36,7 +41,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 - It asks search engines not to index it (`noindex,nofollow`). Anyone with the link can still open it.
 - **Shared storage.** Every project page under `joy0ne.github.io` shares one browser storage area. A key kept "On this device" can be read by anyone using that browser profile and by other pages served from the same address. Keep it "Until I close this tab" (the default) or "Only until I reload this page", create a key just for this page and set a monthly spend limit in the provider's console.
 - `index.html` is a build output. Do not edit it by hand: the browser runs the script only while it matches the hash in the policy, so a changed script leaves a page that does nothing.
-- To check that the page is the audited build: `sha256(index.html)` is `77de8febce632815c2a8b4a4d1bd16035b31127b8f66cab1280e6037882c1a96`.
+- To check that the page is the audited build: `sha256(index.html)` is `22d9433968f23f79ac4080e722fdad4703b943d17f429f0060cf401739c7ec02`.
 
 ## Limits
 
@@ -45,11 +50,12 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 - "Elon" is a fictional archetype of first-principles engineering. It is not Elon Musk, does not speak for him and is not endorsed by him.
 - The line "In the tradition of" names people of the past whose work a field builds on; the teammates are not those people and do not speak for them.
 - A specialist added by an upgrade was written by an AI during a meeting and has not been audited like the built-in ones.
+- A limit is shown only as the provider reports it. Whether your browser may read how much is left in the current window depends on the provider; when it may not, the page says so.
 - A tool for adults at work and study. It is not directed to children.
 
 ## Checks
 
-On 2026-11-30 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 14.9 million fuzz checks and 22,995 deterministic checks, with 18 performance runs inside their budgets, in headless Chromium with a smaller pass on WebKit. In those tests the provider APIs are simulated; no test spends a real key.
+From 2026-11-30 to 12-01 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 27.3 million fuzz checks and 29,286 deterministic checks, with 18 performance runs inside their budgets, in headless Chromium with a smaller pass on WebKit. In those tests the provider APIs are simulated; no test spends a real key.
 
 ## Not in this repository
 
