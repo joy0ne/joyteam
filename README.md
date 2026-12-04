@@ -4,7 +4,7 @@ A meeting room where you talk to a team of AI specialists. One HTML file, no ser
 
 **Open it:** https://joy0ne.github.io/joyteam/
 
-Version 6.5.0 · build `6.5.0+661230d216` · standalone page · a personal tool by joyLab
+Version 6.6.0 · build `6.6.0+34aaa19f04` · standalone page · a personal tool by joyLab
 
 ## What it does
 
@@ -17,6 +17,7 @@ Version 6.5.0 · build `6.5.0+661230d216` · standalone page · a personal tool 
 - **Your camera.** Turn it on and you see yourself in your tile. With each message a still photo goes to the AI that answers, so you can show the team a sketch or an object; your camera view flashes each time one goes out. You are asked once; photos are never saved; Settings stops the photos and keeps the camera. No camera? Take a photo instead.
 - **Slides.** Ask a teammate to present ("apresenta o plano", "walk me through it") and they build slides, put them on their screen and talk you through them one by one. Ask a question at any time: the presentation waits and then goes on. Previous, pause and next sit under the slides, and the arrow keys work too. Ask two teammates and the second waits for the first to finish.
 - **Professional or informal.** Pick the style of the meeting in the lobby, or tap the meeting's name in a call to switch. Deliverables and minutes are written the same way in both.
+- **AI Intelligence or REAL AI Intelligence.** In AI Intelligence, the default, the team answers from what is known. In REAL AI Intelligence it is asked to go past the textbook: to reason from first principles, question accepted theories and put forward its own hypotheses, each marked as established, derived or conjecture, on the model you chose for Deep. Pick it in the lobby, or tap the AI chip in a call and use the switch at the top of the card. The page asks once before it turns on, and what was answered in it carries a REAL tag. It is the same AI, with the same rules and limits.
 - Every teammate has a signature look and a synthetic voice. No face is the likeness of a person.
 - Upgrades in a meeting: ask for a new specialist, a new team, another look or a note. You read the draft and apply it; the page restarts by itself and brings you back to the meeting. An upgrade is data that you approved, never code.
 
@@ -45,7 +46,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 - It asks search engines not to index it (`noindex,nofollow`). Anyone with the link can still open it.
 - **Shared storage.** Every project page under `joy0ne.github.io` shares one browser storage area. A key kept "On this device" can be read by anyone using that browser profile and by other pages served from the same address. Keep it "Until I close this tab" (the default) or "Only until I reload this page", create a key just for this page and set a monthly spend limit in the provider's console.
 - `index.html` is a build output. Do not edit it by hand: the browser runs the script only while it matches the hash in the policy, so a changed script leaves a page that does nothing.
-- To check that the page is the audited build: `sha256(index.html)` is `23da8d46f3f416edf849dc8b5c25f7b05ad99e44d2ce856e7e89d689d59ce040`.
+- To check that the page is the audited build: `sha256(index.html)` is `a358110cbfc9eabf68eaf8c8ca719508759d01e178215780317316325b90464a`.
 
 ## Limits
 
@@ -54,13 +55,14 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 - "Elon" is a fictional archetype of first-principles engineering. It is not Elon Musk, does not speak for him and is not endorsed by him.
 - The line "In the tradition of" names people of the past whose work a field builds on; the teammates are not those people and do not speak for them.
 - A specialist added by an upgrade was written by an AI during a meeting and has not been audited like the built-in ones.
+- REAL AI Intelligence is a way of asking, not another AI. It does not know what nobody knows, a conjecture is an idea to test and not a finding, and its replies are slower and cost more on your key.
 - With the camera on, every teammate who answers a message also receives its photo: on Claude that is about 640 more input tokens per reply, on your key.
 - A limit is shown only as the provider reports it. Whether your browser may read how much is left in the current window depends on the provider; when it may not, the page says so.
 - A tool for adults at work and study. It is not directed to children.
 
 ## Checks
 
-On 2026-12-01 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 30.0 million fuzz checks and 30,375 deterministic checks, with 18 performance runs inside their budgets (on a shared machine a time is judged on its fastest sample), in headless Chromium with a smaller pass on WebKit. In those tests the provider APIs are simulated; no test spends a real key.
+On 2026-12-04 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 31.0 million fuzz checks and 31,536 deterministic checks, with 18 performance runs inside their budgets (on a shared machine a time is judged on its fastest sample), in headless Chromium with a smaller pass on WebKit. In those tests the provider APIs are simulated; no test spends a real key.
 
 ## Not in this repository
 
