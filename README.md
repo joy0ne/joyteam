@@ -4,7 +4,7 @@ A meeting room where you talk to a team of AI specialists. One HTML file, no ser
 
 **Open it:** https://joy0ne.github.io/joyteam/
 
-Version 6.6.0 · build `6.6.0+34aaa19f04` · standalone page · a personal tool by joyLab
+Version 6.7.0 · build `6.7.0+982dbfff3b` · standalone page · a personal tool by joyLab
 
 ## What it does
 
@@ -18,6 +18,7 @@ Version 6.6.0 · build `6.6.0+34aaa19f04` · standalone page · a personal tool 
 - **Slides.** Ask a teammate to present ("apresenta o plano", "walk me through it") and they build slides, put them on their screen and talk you through them one by one. Ask a question at any time: the presentation waits and then goes on. Previous, pause and next sit under the slides, and the arrow keys work too. Ask two teammates and the second waits for the first to finish.
 - **Professional or informal.** Pick the style of the meeting in the lobby, or tap the meeting's name in a call to switch. Deliverables and minutes are written the same way in both.
 - **AI Intelligence or REAL AI Intelligence.** In AI Intelligence, the default, the team answers from what is known. In REAL AI Intelligence it is asked to go past the textbook: to reason from first principles, question accepted theories and put forward its own hypotheses, each marked as established, derived or conjecture, on the model you chose for Deep. Pick it in the lobby, or tap the AI chip in a call and use the switch at the top of the card. The page asks once before it turns on, and what was answered in it carries a REAL tag. It is the same AI, with the same rules and limits.
+- **A call that looks and sounds like one.** On a phone you sit across the top and the team in two columns under you. A gold line marks whoever speaks, and the captions show the speaker's face and their newest words. Teammates talk in short spoken turns, one point at a time, and put anything long on their screen. Send a reaction from the faces button and the team hears of it with your next message. Settings can show each whole character with their scenery instead of a face in a circle.
 - Every teammate has a signature look and a synthetic voice. No face is the likeness of a person.
 - Upgrades in a meeting: ask for a new specialist, a new team, another look or a note. You read the draft and apply it; the page restarts by itself and brings you back to the meeting. An upgrade is data that you approved, never code.
 
@@ -35,6 +36,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 - Meetings, settings, upgrades and, if you choose, the keys are saved only in your browser.
 - A meeting goes to the second provider only if you saved a key for it and the automatic switch is on; the conversation says so the first time it happens, with the company whose terms then apply.
 - A camera photo goes, with your message, only to the AI that answers it. It is not saved in the browser, in the meeting, in the minutes or in an export, and the team is told never to comment on how you look or to guess who anyone is.
+- A reaction goes, as one line, only with your next message to the teammates who answer it. It is never saved.
 - No analytics, no advertising, no cookies, no fonts or scripts from other sites, and no server of ours.
 - Dictation and device voices come from your browser or operating system, which may process audio on their own servers.
 - In the app, "About, privacy and terms" has the full text, a download of everything saved and a delete of everything.
@@ -46,7 +48,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 - It asks search engines not to index it (`noindex,nofollow`). Anyone with the link can still open it.
 - **Shared storage.** Every project page under `joy0ne.github.io` shares one browser storage area. A key kept "On this device" can be read by anyone using that browser profile and by other pages served from the same address. Keep it "Until I close this tab" (the default) or "Only until I reload this page", create a key just for this page and set a monthly spend limit in the provider's console.
 - `index.html` is a build output. Do not edit it by hand: the browser runs the script only while it matches the hash in the policy, so a changed script leaves a page that does nothing.
-- To check that the page is the audited build: `sha256(index.html)` is `a358110cbfc9eabf68eaf8c8ca719508759d01e178215780317316325b90464a`.
+- To check that the page is the audited build: `sha256(index.html)` is `43093faaef1dfcefb3e28972b43b09536ec618b4e4a784f13579b01a20c88fc0`.
 
 ## Limits
 
@@ -62,7 +64,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 
 ## Checks
 
-On 2026-12-04 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 31.0 million fuzz checks and 31,536 deterministic checks, with 18 performance runs inside their budgets (on a shared machine a time is judged on its fastest sample), in headless Chromium with a smaller pass on WebKit. In those tests the provider APIs are simulated; no test spends a real key.
+On 2026-12-12 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 31.9 million fuzz checks and 32,193 deterministic checks, with 18 performance runs inside their budgets (on a shared machine a time is judged on its fastest sample), in headless Chromium with a smaller pass on WebKit. In those tests the provider APIs are simulated; no test spends a real key.
 
 ## Not in this repository
 
