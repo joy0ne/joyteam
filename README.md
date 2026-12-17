@@ -4,7 +4,7 @@ A meeting room where you talk to a team of AI specialists. One HTML file, no ser
 
 **Open it:** https://joy0ne.github.io/joyteam/
 
-Version 6.8.0 · build `6.8.0+5590a6cae6` · standalone page · a personal tool by joyLab
+Version 6.8.1 · build `6.8.1+8b34bfc806` · standalone page · a personal tool by joyLab
 
 ## What it does
 
@@ -19,7 +19,7 @@ Version 6.8.0 · build `6.8.0+5590a6cae6` · standalone page · a personal tool 
 - **Professional or informal.** Pick the style of the meeting in the lobby, or tap the meeting's name in a call to switch. Deliverables and minutes are written the same way in both.
 - **AI Intelligence or REAL AI Intelligence.** In AI Intelligence, the default, the team answers from what is known. In REAL AI Intelligence it is asked to go past the textbook: to reason from first principles, question accepted theories and put forward its own hypotheses, each marked as established, derived or conjecture, on the model you chose for Deep. Pick it in the lobby, or tap the AI chip in a call and use the switch at the top of the card. The page asks once before it turns on, and what was answered in it carries a REAL tag. It is the same AI, with the same rules and limits.
 - **A call that looks and sounds like one.** On a phone you sit across the top and the team in two columns under you. A gold line marks whoever speaks, and the captions show the speaker's face and their newest words. Teammates talk in short spoken turns, one point at a time, and put anything long on their screen. Send a reaction from the faces button and the team hears of it with your next message. Settings can show each whole character with their scenery instead of a face in a circle.
-- **Numbers the page computes.** An AI model writes digits that look right; it does not calculate. So a teammate writes how a number is obtained and the page does the arithmetic itself: with units (it will not add a length to a time), with the uncertainty you give after "±", with the CODATA 2022 constants, and with curves drawn from the values it computed. Equations are typeset by the browser. Start a message with "=" to compute something yourself, such as "= 70 kg * g0 * 3 m in kJ": nothing is sent to an AI. A line that can be read two ways ("2,5" in a list, "200 + 5%", "1/2 kg") is not computed, and the page says how to write each reading.
+- **Numbers the page computes.** An AI model writes digits that look right; it does not calculate. So a teammate writes how a number is obtained and the page does the arithmetic itself: with units (it will not add a length to a time), with the uncertainty you give after "±", with the CODATA 2022 constants, and with curves drawn from the values it computed. Equations are typeset by the browser. Start a message with "=" to compute something yourself, such as "= 70 kg * g0 * 3 m in kJ": nothing is sent to an AI. A line that can be read two ways ("2,5" in a list, "200 + 5%", "1/2 kg") is not computed, and the page says how to write each reading. When lines of a teammate's calculation are not computed, the page asks that teammate once to write them again, and shows the new version only when it computes more and loses no result; the screen then says that it was written again.
 - Every teammate has a signature look and a synthetic voice. No face is the likeness of a person.
 - Upgrades in a meeting: ask for a new specialist, a new team, another look or a note. You read the draft and apply it; the page restarts by itself and brings you back to the meeting. An upgrade is data that you approved, never code.
 
@@ -50,7 +50,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 - It asks search engines not to index it (`noindex,nofollow`). Anyone with the link can still open it.
 - **Shared storage.** Every project page under `joy0ne.github.io` shares one browser storage area. A key kept "On this device" can be read by anyone using that browser profile and by other pages served from the same address. Keep it "Until I close this tab" (the default) or "Only until I reload this page", create a key just for this page and set a monthly spend limit in the provider's console.
 - `index.html` is a build output. Do not edit it by hand: the browser runs the script only while it matches the hash in the policy, so a changed script leaves a page that does nothing.
-- To check that the page is the audited build: `sha256(index.html)` is `fec20d4ff216bbd9742602a32b84b1e26269ab35a015004b0d8042ea0ea83022`.
+- To check that the page is the audited build: `sha256(index.html)` is `0819a03b2df2267192ec8b7020f96c1cad3139b289d3c3814440d93f52af76b8`.
 
 ## Limits
 
@@ -60,6 +60,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 - The line "In the tradition of" names people of the past whose work a field builds on; the teammates are not those people and do not speak for them.
 - A specialist added by an upgrade was written by an AI during a meeting and has not been audited like the built-in ones.
 - The page computes what is written. Whether the formula is the right one for the question is still a judgement: the teammate's, and yours. A number a teammate gives without a calculation is an estimate.
+- A calculation that is written again costs one more call, on the quick model, of a few hundred tokens on your key. A value with more than one reading (rpm, a currency, a word after a count) is not computed.
 - REAL AI Intelligence is a way of asking, not another AI. It does not know what nobody knows, a conjecture is an idea to test and not a finding, and its replies are slower and cost more on your key.
 - With the camera on, every teammate who answers a message also receives its photo: on Claude that is about 640 more input tokens per reply, on your key.
 - A limit is shown only as the provider reports it. Whether your browser may read how much is left in the current window depends on the provider; when it may not, the page says so.
@@ -67,7 +68,7 @@ What you say goes from your browser straight to the provider you chose. Usage ru
 
 ## Checks
 
-On 2026-12-15 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 38.6 million fuzz checks and 33,723 deterministic checks, with 18 performance runs inside their budgets (on a shared machine a time is judged on its fastest sample), in headless Chromium, with the main flows also on WebKit and Firefox in every round. In those tests the provider APIs are simulated; no test spends a real key.
+On 2026-12-16 this build passed nine consecutive clean rounds of its audit pipeline, seven audit prompts per round: 2,880 scripted user journeys, 44.9 million fuzz checks and 35,667 deterministic checks, with 18 performance runs inside their budgets (on a shared machine a time is judged on its fastest sample), in headless Chromium, with the main flows also on WebKit and Firefox in every round. In those tests the provider APIs are simulated; no test spends a real key. Before the count, the calculations were tried with a real model in twelve rounds, typed, in a private copy of the page, and every number on the screens was checked by hand.
 
 ## Not in this repository
 
